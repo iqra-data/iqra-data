@@ -14,7 +14,7 @@ Berlin, Germany · Open to professional opportunities across Germany
 
 ## Professional profile
 
-I combine technology leadership, software development and digital business experience with postgraduate studies in data science. Since 2018, I have led Webiconz Technologies, an international IT and digital marketing agency, with responsibility for business strategy, technical delivery, operations and client growth.
+I combine technology leadership, software development and digital business experience with postgraduate studies in data science. Since 2021, I have led Webiconz Technologies, an international IT and digital marketing agency, with responsibility for business strategy, technical delivery, operations and client growth.
 
 With more than five years of hands-on web development experience, I work across customer requirements, digital product delivery, API integration, website performance and conversion journeys. My experience includes WordPress, Shopify, SEO, Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO).
 
@@ -24,7 +24,7 @@ My current focus is applying data analytics, machine learning and AI-assisted de
 
 **Founder & CEO — Webiconz Technologies**  
 Strategic direction · Technical delivery · Team leadership  
-2018–Present
+2021–Present
 
 - Direct business strategy, technical and marketing delivery, stakeholder relationships and business operations.
 - Lead cross-functional development and marketing teams, aligning priorities, client requirements and delivery outcomes.
@@ -104,7 +104,7 @@ SEO · AEO · GEO · Digital marketing · E-commerce · Customer discovery · Pr
 
 ## Professional development
 
-Search Engine Optimization (2020) · WordPress and Creative Writing (2019) · Digital Marketing and Freelancing (2018) — DigiSkills.
+Search Engine Optimization (2020) · WordPress and Creative Writing (2019) · Digital Marketing and Freelancing (2021) — DigiSkills.
 
 ## Connect
 
