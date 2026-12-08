@@ -9,11 +9,8 @@ Founder & CEO, Webiconz Technologies · MSc Data Science (in progress)
 Berlin, Germany · Open to professional opportunities across Germany
 
 <p>
-<a href="https://www.linkedin.com/in/iiqrachaudhry/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" width="26" height="26" /></a> &nbsp;
-<a href="https://github.com/iqra-data"><img src="https://cdn.simpleicons.org/github/181717/ffffff" alt="GitHub" width="26" height="26" /></a>
+<a href="https://www.linkedin.com/in/iiqrachaudhry/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" width="22" height="22" /></a> <a href="https://www.linkedin.com/in/iiqrachaudhry/">LinkedIn</a> &nbsp;&nbsp; <a href="https://github.com/iqra-data"><img src="https://cdn.simpleicons.org/github/181717/ffffff" alt="GitHub" width="22" height="22" /></a> <a href="https://github.com/iqra-data">GitHub</a> &nbsp;&nbsp; <a href="https://webiconz.com/"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" alt="Company website" width="22" height="22" /></a> <a href="https://webiconz.com/">Company website</a> &nbsp;&nbsp; <a href="https://github.com/iqra-data/new-practice-project"><img src="https://cdn.simpleicons.org/git/F05032" alt="Portfolio" width="22" height="22" /></a> <a href="https://github.com/iqra-data/new-practice-project">Technical portfolio</a>
 </p>
-
-[LinkedIn](https://www.linkedin.com/in/iiqrachaudhry/) · [Company website](https://webiconz.com/) · [Technical portfolio](https://github.com/iqra-data/new-practice-project)
 
 ---
 
@@ -119,7 +116,9 @@ I welcome conversations with recruiters and hiring teams working at the intersec
 
 Based in Berlin and willing to relocate within Germany.
 
-<a href="https://www.linkedin.com/in/iiqrachaudhry/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" width="24" height="24" /></a> &nbsp; [Connect with me on LinkedIn](https://www.linkedin.com/in/iiqrachaudhry/) · [Company website](https://webiconz.com/)
+<p>
+<a href="https://www.linkedin.com/in/iiqrachaudhry/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="Connect on LinkedIn" width="22" height="22" /></a> <a href="https://www.linkedin.com/in/iiqrachaudhry/">Connect on LinkedIn</a> &nbsp;&nbsp; <a href="https://webiconz.com/"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" alt="Company website" width="22" height="22" /></a> <a href="https://webiconz.com/">Company website</a>
+</p>
 
 ---
 
