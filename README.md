@@ -2,13 +2,20 @@
 
 # Iqra Zulfiqar
 
-### Technology & Digital Business Leader | Data Science | Applied AI
+### Technology Leadership · Digital Business · Data Science & AI
 
 Founder & CEO, Webiconz Technologies · MSc Data Science (in progress)
 
 Berlin, Germany · Open to professional opportunities across Germany
 
-[LinkedIn](https://www.linkedin.com/in/iiqrachaudhry/) · [Webiconz Technologies](https://webiconz.com/) · [Technical portfolio](https://github.com/iqra-data/new-practice-project)
+<p>
+<a href="https://www.linkedin.com/in/iiqrachaudhry/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" width="26" height="26" /></a> &nbsp;
+<a href="https://github.com/iqra-data"><img src="https://cdn.simpleicons.org/github/181717/ffffff" alt="GitHub" width="26" height="26" /></a>
+</p>
+
+[LinkedIn](https://www.linkedin.com/in/iiqrachaudhry/) · [Company website](https://webiconz.com/) · [Technical portfolio](https://github.com/iqra-data/new-practice-project)
+
+---
 
 </div>
 
@@ -106,7 +113,7 @@ SEO · AEO · GEO · Digital marketing · E-commerce · Customer discovery · Pr
 
 Search Engine Optimization (2020) · WordPress and Creative Writing (2019) · Digital Marketing and Freelancing (2021) — DigiSkills.
 
-## Connect
+## Connect & collaborate
 
 I welcome conversations with recruiters and hiring teams working at the intersection of technology, data, AI and digital business, including technical product delivery, digital analytics, data analytics and e-commerce intelligence.
 
