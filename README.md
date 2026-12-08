@@ -10,6 +10,9 @@
 [![Opportunities](https://img.shields.io/badge/Open_to-Data_Opportunities-16803c?style=flat-square)](https://github.com/iqra-data)
 [![Portfolio](https://img.shields.io/badge/Explore-My_Portfolio-181717?style=flat-square&logo=github)](https://github.com/iqra-data/new-practice-project)
 
+
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iiqrachaudhry/)
+
 </div>
 
 ## About me
@@ -58,7 +61,9 @@ I value reproducible analysis, clear documentation and practical solutions to re
 
 **Recruiters and hiring teams:** I welcome conversations about Data Analyst, Data Engineering and related Python/SQL opportunities in Germany. If my projects align with your team's needs, I'd be happy to discuss them.
 
-Visit my [GitHub profile](https://github.com/iqra-data) and use the contact details listed there.
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iiqrachaudhry/)
+
+[Message me on LinkedIn](https://www.linkedin.com/in/iiqrachaudhry/) to discuss relevant opportunities, collaborations or my portfolio projects.
 
 ---
 
