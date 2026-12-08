@@ -1,87 +1,130 @@
 <div align="center">
 
-# Hi, I'm Iqra
+# Iqra Zulfiqar
 
-### Data Analytics & Digital Intelligence
+### Technology & Digital Business Leader | Data Science | Applied AI
 
-**Python · SQL · Applied AI · WordPress · Shopify · SEO · AEO · GEO**
+Founder & CEO, Webiconz Technologies · MSc Data Science (in progress)
 
-Connecting digital commerce, search visibility and business analytics through data-driven solutions.
+Berlin, Germany · Open to professional opportunities across Germany
 
-Germany · Open to relevant career opportunities
-
-
-
-[Connect on LinkedIn](https://www.linkedin.com/in/iiqrachaudhry/)
+[LinkedIn](https://www.linkedin.com/in/iiqrachaudhry/) · [Webiconz Technologies](https://webiconz.com/) · [Technical portfolio](https://github.com/iqra-data/new-practice-project)
 
 </div>
 
-## About me
+## Professional profile
 
-I bring experience in **WordPress, Shopify, SEO, Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO)**, alongside a growing technical portfolio in Python, SQL, data analytics and applied AI.
+I combine technology leadership, software development and digital business experience with postgraduate studies in data science. Since 2018, I have led Webiconz Technologies, an international IT and digital marketing agency, with responsibility for business strategy, technical delivery, operations and client growth.
 
-My focus is connecting digital business challenges with data-driven solutions — from e-commerce performance and customer behavior to search intelligence, website monitoring and workflow automation. I also explore industrial energy analytics and reliable data pipelines.
+With more than five years of hands-on web development experience, I work across customer requirements, digital product delivery, API integration, website performance and conversion journeys. My experience includes WordPress, Shopify, SEO, Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO).
 
-## Where digital experience meets data
+My current focus is applying data analytics, machine learning and AI-assisted development to business problems, reliable workflows and digital products.
 
-| Domain | Focus |
+## Professional experience
+
+**Founder & CEO | Digital Marketing Manager — Webiconz Technologies**  
+2018–Present
+
+- Lead technical and marketing delivery, stakeholder relationships and business operations.
+- Translate customer requirements into digital products and services, with a focus on client retention.
+- Coordinate Agile delivery using Jira and Confluence.
+- Apply digital analytics and AI-assisted development to workflow improvement and business decisions.
+
+**School Branch Manager — Allied Schools**  
+2016–2018
+
+- Managed operations, staff and digital workflow improvements.
+- Reduced teaching aid costs by 50% through process improvements.
+
+**IT Knowledge Manager — Allied Schools**  
+2010–2012
+
+- Supported IT initiatives, management reporting and staff training.
+
+## Education
+
+**MSc Data Science — Arden University, Berlin**  
+In progress; final project underway.
+
+Coursework includes mathematics for data science, artificial intelligence and neural networks, big data and cloud computing, programming for data analytics, data visualisation and machine learning.
+
+**BSc Information Technology — Virtual University of Pakistan**  
+2012–2016
+
+Final-year project: **The Smart Miner**, a C#/.NET desktop data-mining application integrating 1R classification, missing-value imputation and binning for noisy data.
+
+## Technical expertise
+
+**Software engineering & digital platforms**
+
+<p>
+<img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" width="30" height="30" /> &nbsp;
+<img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" width="30" height="30" /> &nbsp;
+<img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" width="30" height="30" /> &nbsp;
+<img src="https://cdn.simpleicons.org/nextdotjs" alt="Next.js" width="30" height="30" /> &nbsp;
+<img src="https://cdn.simpleicons.org/rubyonrails/D30001" alt="Ruby on Rails" width="30" height="30" /> &nbsp;
+<img src="https://cdn.simpleicons.org/wordpress/21759B" alt="WordPress" width="30" height="30" /> &nbsp;
+<img src="https://cdn.simpleicons.org/shopify/7AB55C" alt="Shopify" width="30" height="30" />
+</p>
+
+JavaScript · TypeScript · React · Next.js · Ruby on Rails · Hotwire · REST APIs · WordPress · Shopify
+
+**Data science & analytics**
+
+<p>
+<img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" width="30" height="30" /> &nbsp;
+<img src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL" width="30" height="30" /> &nbsp;
+<img src="https://cdn.simpleicons.org/pandas/150458" alt="Pandas" width="30" height="30" /> &nbsp;
+<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit" width="30" height="30" />
+</p>
+
+Python · SQL/MySQL · Machine learning · Neural networks · LLMs · Data analysis and visualisation
+
+**Delivery & infrastructure**
+
+<p>
+<img src="https://cdn.simpleicons.org/git/F05032" alt="Git" width="30" height="30" /> &nbsp;
+<img src="https://cdn.simpleicons.org/github" alt="GitHub" width="30" height="30" /> &nbsp;
+<img src="https://cdn.simpleicons.org/jira/0052CC" alt="Jira" width="30" height="30" /> &nbsp;
+<img src="https://cdn.simpleicons.org/confluence/172B4D" alt="Confluence" width="30" height="30" /> &nbsp;
+<img src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux" width="30" height="30" />
+</p>
+
+Git · GitHub · CI/CD · Jira · Confluence · Cloud computing · Linux · Windows · Virtualisation · Claude Code · Cursor
+
+**Digital intelligence & leadership**
+
+SEO · AEO · GEO · Digital marketing · E-commerce · Customer discovery · Product delivery · Stakeholder management · Team leadership
+
+## Selected technical projects
+
+| Project | Focus |
 | --- | --- |
-| Digital commerce | Shopify, WordPress, customer and revenue analytics |
-| Search intelligence | SEO, technical audits, AEO and GEO |
-| Data analytics | Python, SQL, reporting and business insights |
-| Data engineering | Data validation, reproducibility and automation |
-| Applied AI | AI response evaluation and emerging search technologies |
-
-## Featured projects
-
-| Project | Business application |
-| --- | --- |
-| [Industrial Energy Data — MES PoC](https://github.com/iqra-data/MES-Energy-Data-PoC) | Industrial energy data analysis and proof-of-concept development |
-| [Sales Performance Analytics](https://github.com/iqra-data/sales-performance-analysis-report-python) | Business performance reporting and sales insights |
-| [Customer Segmentation](https://github.com/iqra-data/customer-segmentation-analysis-python) | Understanding customer groups for targeted decisions |
-| [SEO Audit Monitoring](https://github.com/iqra-data/new-practice-project/tree/main/seo-audit-monitoring) | Tracking website audit metrics and regressions |
+| [MES Energy Data PoC](https://github.com/iqra-data/MES-Energy-Data-PoC) | Industrial energy data and proof-of-concept development |
+| [Sales Performance Analytics](https://github.com/iqra-data/sales-performance-analysis-report-python) | Business reporting and sales analysis |
+| [Customer Segmentation](https://github.com/iqra-data/customer-segmentation-analysis-python) | Customer behaviour and segmentation |
+| [SEO Audit Monitoring](https://github.com/iqra-data/new-practice-project/tree/main/seo-audit-monitoring) | Website audit history and regression monitoring |
+| [Data Quality Validation](https://github.com/iqra-data/new-practice-project/tree/main/data-quality-validation-pipeline) | Validation of missing, duplicate and invalid records |
 | [SQL Revenue Analytics](https://github.com/iqra-data/new-practice-project/tree/main/sql-revenue-performance-analytics) | Revenue aggregation and regional performance |
-| [Data Quality Pipeline](https://github.com/iqra-data/new-practice-project/tree/main/data-quality-validation-pipeline) | Detecting duplicate, missing and invalid records |
-| [Customer Retention Analytics](https://github.com/iqra-data/new-practice-project/tree/main/customer-retention-cohort-analytics) | Cohort-based retention analysis |
-| [LLM Evaluation Metrics](https://github.com/iqra-data/new-practice-project/tree/main/llm-response-evaluation-metrics) | Exploring text-based AI evaluation |
+| [Industrial Carbon Analytics](https://github.com/iqra-data/new-practice-project/tree/main/industrial-carbon-emissions-analytics) | Energy-based emissions estimation |
+| [LLM Evaluation Metrics](https://github.com/iqra-data/new-practice-project/tree/main/llm-response-evaluation-metrics) | Text-based AI evaluation |
 
-[**Explore all portfolio projects →**](https://github.com/iqra-data/new-practice-project)
+[Explore the full technical portfolio](https://github.com/iqra-data/new-practice-project)
 
-## Technical toolkit
+## Professional development
 
-**Digital platforms & search**
+Search Engine Optimization (2020) · WordPress and Creative Writing (2019) · Digital Marketing and Freelancing (2018) — DigiSkills.
 
-[![Digital platforms](https://skillicons.dev/icons?i=wordpress)](https://wordpress.org) <a href="https://www.shopify.com/"><img src="https://cdn.simpleicons.org/shopify/7AB55C" alt="Shopify" width="40" height="40" /></a>
+Education Leadership and Management (2017) — Virtual University of Pakistan.
 
-SEO · AEO · GEO
+## Connect
 
-**Data & analytics**
+I welcome conversations with recruiters and hiring teams working at the intersection of technology, data, AI and digital business, including technical product delivery, digital analytics, data analytics and e-commerce intelligence.
 
-<div align="center">
+Based in Berlin and willing to relocate within Germany.
 
-[![Tools](https://skillicons.dev/icons?i=py,sqlite,git,github,githubactions,vscode&perline=6)](https://skillicons.dev)
-
-SQL · Pandas · Streamlit · Data Quality
-
-</div>
-
-## What I'm exploring
-
-- Data analytics and business intelligence
-- Data engineering and reliable data pipelines
-- Industrial energy and sustainability analytics
-- Applied AI and evaluation
-- Interactive dashboards and website intelligence
-- E-commerce analytics and AI search visibility
-
-## Let's connect
-
-**Recruiters and hiring teams:** I welcome conversations about Data Analytics, Digital Analytics, E-commerce Analytics, Search Intelligence and Data Engineering opportunities in Germany. If my projects align with your team's needs, I'd be happy to discuss them.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/iiqrachaudhry/)
-
-[Message me on LinkedIn](https://www.linkedin.com/in/iiqrachaudhry/) to discuss relevant opportunities, collaborations or my portfolio projects.
+<a href="https://www.linkedin.com/in/iiqrachaudhry/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" width="24" height="24" /></a> &nbsp; [Connect with me on LinkedIn](https://www.linkedin.com/in/iiqrachaudhry/) · [Company website](https://webiconz.com/)
 
 ---
 
-<sub>Portfolio examples include educational and AI-assisted work; synthetic data is identified in project documentation.</sub>
+<sub>Professional experience and academic work are distinguished from portfolio demonstrations. Some portfolio examples are AI-assisted and use synthetic data, as documented in their repositories.</sub>
