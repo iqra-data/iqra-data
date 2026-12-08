@@ -1,68 +1,65 @@
 <div align="center">
 
 # Hi, I'm Iqra 👋
-### Data Analytics • Python • SQL • Applied AI
 
-Building a portfolio of practical data analytics, industrial energy, and website intelligence projects.
+### Data Analytics | Data Engineering | Python | SQL | Applied AI
 
-[![GitHub](https://img.shields.io/badge/GitHub-iqra--data-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/iqra-data)
+**Turning data into actionable insights, reliable workflows and measurable business value.**
+
+[![Location](https://img.shields.io/badge/Location-Germany-2563eb?style=flat-square)](https://github.com/iqra-data)
+[![Opportunities](https://img.shields.io/badge/Open_to-Data_Opportunities-16803c?style=flat-square)](https://github.com/iqra-data)
+[![Portfolio](https://img.shields.io/badge/Explore-My_Portfolio-181717?style=flat-square&logo=github)](https://github.com/iqra-data/new-practice-project)
 
 </div>
 
-## 👩‍💻 Introduction
+## About me
 
-I'm developing and documenting hands-on projects around **Python, SQL, data quality, industrial energy analytics, and AI evaluation**. This repository brings together smaller, reproducible examples that demonstrate a specific technique, with sample data, instructions, and automated checks.
+I'm focused on transforming raw data into meaningful insights through analytics, SQL, Python and applied AI. My portfolio explores business performance, customer behavior, industrial energy data, data quality and website intelligence.
 
-*Portfolio projects are educational examples, some prepared with AI assistance. They do not imply employment history or production deployment.*
+I value reproducible analysis, clear documentation and practical solutions to real business questions.
 
-## 🎯 Areas of Interest
+## Featured projects
 
-- Data analysis, reporting, and SQL
-- Data engineering and validation workflows
-- Industrial energy and carbon analytics
-- Applied AI and model evaluation
-- SEO intelligence and website monitoring
-
-## 🛠 Tools & Technologies
-
-[![Tools](https://skillicons.dev/icons?i=py,github,git,sqlite,vscode&perline=5)](https://skillicons.dev)
-
-**Core:** Python · SQL / SQLite · CSV · GitHub Actions
-
-**Dashboard experiments:** Streamlit · Pandas
-
-## 📌 Featured Projects
-
-| Project | Focus |
+| Project | Business application |
 | --- | --- |
-| [SEO Audit Monitoring](seo-audit-monitoring/) | Track audit history and site-level SEO regressions |
-| [SQL Revenue Performance Analytics](sql-revenue-performance-analytics/) | Aggregate business sales with SQL |
-| [Customer Retention Cohort Analytics](customer-retention-cohort-analytics/) | Measure retention across cohorts |
-| [Data Quality Validation Pipeline](data-quality-validation-pipeline/) | Find invalid and duplicate records |
-| [Industrial Carbon Emissions Analytics](industrial-carbon-emissions-analytics/) | Estimate emissions from energy and supplied factors |
-| [LLM Response Evaluation Metrics](llm-response-evaluation-metrics/) | Evaluate answer token overlap |
-| [Personal Finance Spending Analytics](projects/personal_finance_spending_analytics.py) | Analyze category-based expenses |
-| [Document Text Frequency Analytics](projects/document_text_frequency_analytics.py) | Count and summarize text |
-| [Secure Credential and Token Demo](projects/secure_credential_and_token_demo.py) | Educational password hashing and signed-token concepts |
+| [Industrial Energy Data — MES PoC](https://github.com/iqra-data/MES-Energy-Data-PoC) | Industrial energy data analysis and proof-of-concept development |
+| [Sales Performance Analytics](https://github.com/iqra-data/sales-performance-analysis-report-python) | Business performance reporting and sales insights |
+| [Customer Segmentation](https://github.com/iqra-data/customer-segmentation-analysis-python) | Understanding customer groups for targeted decisions |
+| [SEO Audit Monitoring](https://github.com/iqra-data/new-practice-project/tree/main/seo-audit-monitoring) | Tracking website audit metrics and regressions |
+| [SQL Revenue Analytics](https://github.com/iqra-data/new-practice-project/tree/main/sql-revenue-performance-analytics) | Revenue aggregation and regional performance |
+| [Data Quality Pipeline](https://github.com/iqra-data/new-practice-project/tree/main/data-quality-validation-pipeline) | Detecting duplicate, missing and invalid records |
+| [Customer Retention Analytics](https://github.com/iqra-data/new-practice-project/tree/main/customer-retention-cohort-analytics) | Cohort-based retention analysis |
+| [LLM Evaluation Metrics](https://github.com/iqra-data/new-practice-project/tree/main/llm-response-evaluation-metrics) | Exploring text-based AI evaluation |
 
-## 📚 More Work
+[**Explore all portfolio projects →**](https://github.com/iqra-data/new-practice-project)
 
-- [MES Energy Data Proof of Concept](https://github.com/iqra-data/MES-Energy-Data-PoC)
-- [Sales Performance Analysis](https://github.com/iqra-data/sales-performance-analysis-report-python)
-- [Customer Segmentation Analysis](https://github.com/iqra-data/customer-segmentation-analysis-python)
+## Technical toolkit
 
-## ✅ Running the Examples
+<div align="center">
 
-```bash
-python -m unittest discover -s tests -v
-```
+[![Tools](https://skillicons.dev/icons?i=py,sqlite,git,github,githubactions,vscode&perline=6)](https://skillicons.dev)
 
-See [PROJECTS.md](PROJECTS.md) and each project's README for the individual run commands. Examples use synthetic inputs where stated.
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Data Quality](https://img.shields.io/badge/Data_Quality-2563eb?style=flat-square)
 
-## 📫 Connect
+</div>
 
-- [GitHub Profile](https://github.com/iqra-data)
+## What I'm exploring
+
+- Data analytics and business intelligence
+- Data engineering and reliable data pipelines
+- Industrial energy and sustainability analytics
+- Applied AI and evaluation
+- Interactive dashboards and website intelligence
+
+## Let's connect
+
+**Recruiters and hiring teams:** I welcome conversations about Data Analyst, Data Engineering and related Python/SQL opportunities in Germany. If my projects align with your team's needs, I'd be happy to discuss them.
+
+Visit my [GitHub profile](https://github.com/iqra-data) and use the contact details listed there.
 
 ---
 
-<sub>Focused on clear documentation, reproducible examples, and meaningful project names.</sub>
+<sub>Portfolio examples include educational and AI-assisted work; synthetic data is identified in project documentation.</sub>
