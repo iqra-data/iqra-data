@@ -22,24 +22,15 @@ My current focus is applying data analytics, machine learning and AI-assisted de
 
 ## Professional experience
 
-**Founder & CEO | Digital Marketing Manager — Webiconz Technologies**  
+**Founder & CEO — Webiconz Technologies**  
+Strategic direction · Technical delivery · Team leadership  
 2018–Present
 
-- Lead technical and marketing delivery, stakeholder relationships and business operations.
+- Direct business strategy, technical and marketing delivery, stakeholder relationships and business operations.
+- Lead cross-functional development and marketing teams, aligning priorities, client requirements and delivery outcomes.
 - Translate customer requirements into digital products and services, with a focus on client retention.
 - Coordinate Agile delivery using Jira and Confluence.
 - Apply digital analytics and AI-assisted development to workflow improvement and business decisions.
-
-**School Branch Manager — Allied Schools**  
-2016–2018
-
-- Managed operations, staff and digital workflow improvements.
-- Reduced teaching aid costs by 50% through process improvements.
-
-**IT Knowledge Manager — Allied Schools**  
-2010–2012
-
-- Supported IT initiatives, management reporting and staff training.
 
 ## Education
 
@@ -114,8 +105,6 @@ SEO · AEO · GEO · Digital marketing · E-commerce · Customer discovery · Pr
 ## Professional development
 
 Search Engine Optimization (2020) · WordPress and Creative Writing (2019) · Digital Marketing and Freelancing (2018) — DigiSkills.
-
-Education Leadership and Management (2017) — Virtual University of Pakistan.
 
 ## Connect
 
